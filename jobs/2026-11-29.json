@@ -1,0 +1,69 @@
+{
+ "date": "2026-11-29",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/021795922331910e1f2c28e220bf76d8a56e2a46eaa08e97b9720_1795922345317_15876365.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/02179592233297336582de0ab192f8b1710090b8a2fff5ce7aa54_1795922352241_d4815b00.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/021795922334731e8ad6f8fac80a9b78040141fa10ae51d422be4_1795922351458_a17b1f27.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/0217959223347795b7c5d80188542749d9bf0e4ecbfb37f62d387_1795922357917_2fcb09ff.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/02179592233611807b4b942199433a510c68da6d01b36ec9f5d5d_1795922353672_231c256b.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/02179592233683469d9f56ebaf8adc0cbe3483f4c0cffb8c5b155_1795922355183_a1a43099.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/021795922338042a81c77d48bc6ef475723297888da3516deed7a_1795922349923_906cea94.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/021795922338808f6062c0432612ee8d02c106a4a445010a64175_1795922357888_6c9a5a87.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/021795922401793e8ad6f8fac80a9b78040141fa10ae51dafca61_1795922413753_b0b923d8.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/02179592240292089d42e27515f10b9851ac8a38a24d9cdd666f6_1795922419713_1dc881b4.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/02179592240297599b13dab45b2d10982c2cf34f4d4639df0efa3_1795922415552_e620cfd5.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/021795922403897a81c77d48bc6ef475723297888da351648ab33_1795922415219_57916558.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/02179592240487815b33ccaa151d3ed7feaaa761bc71c37ca92f3_1795922417645_361cf706.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/02179592240585147fde1ce057a4e39ca4c3f804f8e42e0164057_1795922420351_9da6911b.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/0217959224067520d9bd7330cfa68208494cd13d7460bbab00eeb_1795922423303_a9dc27c9.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/021795922407854cab51c90d4ba35885c8041829e1e0de96ac6da_1795922423316_719c5f53.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-11/create-image/1LpKxT3JLG0oJKq0dGlH/021795922466794e0570d30189b68d5608c0b11774ff85bedfd6e_1795922488865_c2d11483.png"
+ },
+ "reels": {
+  "bake": {
+   "images": ["A1","A2","A3","A4","A5"],
+   "title_small": "Bake something",
+   "title_big": ["simple"],
+   "tips": [
+    [["Easy recipe"], ["Muffins, banana bread", "or oat cookies."]],
+    [["Measure first"], ["Set out every ingredient", "before you start."]],
+    [["Share it"], ["Bring a batch to a", "friend or neighbor."]]
+   ],
+   "cta": ["Bake, share,", "enjoy."]
+  },
+  "unwind": {
+   "images": ["B1","B2","B3","B4","B5"],
+   "title_small": "Evening wind-down:",
+   "title_big": ["music to", "unwind"],
+   "tips": [
+    [["Pick calm songs"], ["Slow, soft tunes help", "the room feel peaceful."]],
+    [["Dim the lights"], ["Lamps make the room", "feel cozy."]],
+    [["Just listen"], ["Put the phone down", "for a whole song."]]
+   ],
+   "cta": ["Press play.", "Relax."]
+  }
+ },
+ "carousels": {
+  "mushroom": {
+   "images": ["C1","C2","C3","C4","C5","C6"],
+   "cover": ["Mushroom", "ideas", "to try"],
+   "label": "Mushroom idea",
+   "items": [
+    [["Saute"], ["Golden in a hot pan", "with a little oil."]],
+    [["Roast"], ["Toss and bake until", "browned and tender."]],
+    [["Soup"], ["Simmer into a", "cozy bowl."]],
+    [["Stuffed"], ["Fill caps with herbs", "and breadcrumbs."]]
+   ],
+   "cta_big": ["Save this", "for dinner."],
+   "cta_sub": ["Which will you try?"]
+  }
+ },
+ "posts": {
+  "pause": {
+   "image": "P",
+   "kicker": "Mindful moment",
+   "title": ["Pause before", "you reply."],
+   "body": ["One slow breath can change", "how a conversation feels."]
+  }
+ }
+}
