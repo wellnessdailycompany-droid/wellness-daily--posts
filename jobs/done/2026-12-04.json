@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "outputs": {
+  "beets": [
+   "images/2026-12-04-flow-beets/slide1.png",
+   "images/2026-12-04-flow-beets/slide2.png",
+   "images/2026-12-04-flow-beets/slide3.png",
+   "images/2026-12-04-flow-beets/slide4.png",
+   "images/2026-12-04-flow-beets/slide5.png",
+   "images/2026-12-04-flow-beets/slide6.png",
+   "images/2026-12-04-flow-beets/slide1-tt.jpg",
+   "images/2026-12-04-flow-beets/slide2-tt.jpg",
+   "images/2026-12-04-flow-beets/slide3-tt.jpg",
+   "images/2026-12-04-flow-beets/slide4-tt.jpg",
+   "images/2026-12-04-flow-beets/slide5-tt.jpg",
+   "images/2026-12-04-flow-beets/slide6-tt.jpg"
+  ],
+  "recipe": [
+   "images/2026-12-04-flow-recipe/post.png",
+   "images/2026-12-04-flow-recipe/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 7
+}
