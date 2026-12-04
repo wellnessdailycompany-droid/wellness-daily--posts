@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "photos": {
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021796354330767c323afa74840446e61be924aaf3459ee75e44a_1796354347849_064fae92.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217963543317524d21f3e3e165e25fcf12f86815b4407f54b568_1796354343797_c65bfd0c.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021796354332765df1fe1cc6cb558c8468775817e951d5d2ba509_1796354347937_8b913e74.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179635433479739debe34dc0faea573b1e9db2da7e27bfcc195_1796354348314_2851a7e5.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021796354334929c95e3350f28d4e5f7ad155450ef541a3fb60dd_1796354350042_5d7ead9f.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021796354335983f0a583d75381f7c0a662383f3247915eb309e3_1796354352573_de684a51.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217963543368008eedaf36e20f5141b2bc84e877dea1f759d6fc_1796354347065_6c7f86fb.png"
+ },
+ "reels": {},
+ "carousels": {
+  "beets": {
+   "images": ["C1","C2","C3","C4","C5","C6"],
+   "cover": ["Beet", "ideas", "to try"],
+   "label": "Beet idea",
+   "items": [
+    [["Roast them"], ["Toss with olive oil", "and a pinch of salt."]],
+    [["Beet salad"], ["Add greens and", "a little cheese."]],
+    [["Beet hummus"], ["Blend into chickpeas", "for a bright dip."]],
+    [["Beet soup"], ["Simmer with onion", "and broth."]]
+   ],
+   "cta_big": ["Save this", "for later."],
+   "cta_sub": ["Which one is first?", "Tell us below."]
+  }
+ },
+ "posts": {
+  "recipe": {
+   "image": "P",
+   "kicker": "Little spark",
+   "title": ["Swap a favorite", "recipe with", "a friend."],
+   "body": ["Try theirs", "this weekend."]
+  }
+ }
+}
