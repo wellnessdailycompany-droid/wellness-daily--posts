@@ -90,3 +90,5 @@ Ideas not yet used: hydration myths, fruit-forward desserts, stretch your hands/
 - 2026-12-02 run: queue covered through Dec 7; added Dec 8 and 9 as buffer (full mix + TikTok copies, JPG for TikTok photos, offsets -06:00). Queue now runs through 2026-12-09. New topics used: freeze a meal, carrot ideas carousel, ask for a hand, pause before you buy, tame the paper pile, yogurt bowls carousel, be seen on evening walks, cozy no-spend evening.
 
 - 2026-12-04 run: queue covered through Dec 9; added Dec 10 and 11 as buffer (full mix + TikTok copies, JPG for TikTok photos, offsets -06:00). Queue now runs through 2026-12-11. New topics used: hot drink station, kiwi ideas carousel, return something you borrowed, start a recipe box, host a cookie swap, cottage cheese ideas carousel, tidy your car, homemade pizza night.
+
+- 2026-12-07 run: queue already covered Dec 7-11 (40 posts, all PENDING, videoCoverMilliseconds present on TikTok videos); no new days needed. Next run should add Dec 12+ when coverage drops under 4 full days.
