@@ -94,3 +94,5 @@ Ideas not yet used: hydration myths, fruit-forward desserts, stretch your hands/
 - 2026-12-07 run: queue already covered Dec 7-11 (40 posts, all PENDING, videoCoverMilliseconds present on TikTok videos); no new days needed. Next run should add Dec 12+ when coverage drops under 4 full days.
 
 - 2026-12-07 (evening) run: queue covered Dec 8-11; added Dec 12 and 13 as buffer (full mix + TikTok copies, JPG for TikTok photos, offsets -06:00). Queue now runs through 2026-12-13. New topics used: visit a museum, hummus ideas carousel, test your smoke alarms, start a memory jar, plan your outfits, avocado ideas carousel, back up your photos, boot care basics.
+
+- 2026-12-08 run: queue already covered Dec 8-13 (48 posts, all PENDING, videoCoverMilliseconds present on TikTok videos); no new days needed. Next run should add Dec 14+ when coverage drops under 4 full days.
