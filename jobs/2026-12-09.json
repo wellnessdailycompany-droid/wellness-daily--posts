@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-09",
+ "photos": {
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021796786301942c891133c7aa592195d19c3080f8a135dc52025_1796786321083_76067ff8.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217967863024809ded32e803badef81244c2c5f5c7f1be2899a6_1796786320792_0ab72e60.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217967863038188eedaf36e20f5141b2bc84e877dea1f7d2958b_1796786321034_e37e3478.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179678630449432716c93dca5f9defc0d360fd0d690bdc04707_1796786323731_8116d3d1.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217967863058559e96f8c80ac47960a454270e9930f954c8afd4_1796786320704_04c03b43.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021796786307115b70b2a74477c2b606f823ac231da832973bff9_1796786327622_b93c08f6.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021796786307871f419ea1e39f9dd10a4a699a297e9c9a1319655_1796786323055_305a61c7.png"
+ },
+ "reels": {},
+ "carousels": {
+  "yogurt": {
+   "images": ["C1","C2","C3","C4","C5","C6"],
+   "cover": ["Build your own:", "yogurt", "bowls"],
+   "label": "Bowl idea",
+   "items": [
+    [["Berries", "and oats"], ["Sweet, with a", "bit of chew."]],
+    [["Banana and", "peanut butter"], ["Creamy and filling."]],
+    [["Apple and", "cinnamon"], ["Add walnuts", "for crunch."]],
+    [["Go savory", "with cucumber"], ["Add herbs and", "black pepper."]]
+   ],
+   "cta_big": ["Save your", "favorite."],
+   "cta_sub": ["Sweet or savory?", "Tell us below."]
+  }
+ },
+ "posts": {
+  "seen": {
+   "image": "P",
+   "kicker": "Dark evening tip",
+   "title": ["Be easy to see", "on your", "evening walk."],
+   "body": ["Wear something reflective", "or carry a small light."]
+  }
+ }
+}
