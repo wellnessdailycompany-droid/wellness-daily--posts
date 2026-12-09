@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "outputs": {
+  "yogurt": [
+   "images/2026-12-09-flow-yogurt/slide1.png",
+   "images/2026-12-09-flow-yogurt/slide2.png",
+   "images/2026-12-09-flow-yogurt/slide3.png",
+   "images/2026-12-09-flow-yogurt/slide4.png",
+   "images/2026-12-09-flow-yogurt/slide5.png",
+   "images/2026-12-09-flow-yogurt/slide6.png",
+   "images/2026-12-09-flow-yogurt/slide1-tt.jpg",
+   "images/2026-12-09-flow-yogurt/slide2-tt.jpg",
+   "images/2026-12-09-flow-yogurt/slide3-tt.jpg",
+   "images/2026-12-09-flow-yogurt/slide4-tt.jpg",
+   "images/2026-12-09-flow-yogurt/slide5-tt.jpg",
+   "images/2026-12-09-flow-yogurt/slide6-tt.jpg"
+  ],
+  "seen": [
+   "images/2026-12-09-flow-seen/post.png",
+   "images/2026-12-09-flow-seen/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 7
+}
