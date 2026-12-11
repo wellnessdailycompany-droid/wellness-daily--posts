@@ -102,3 +102,5 @@ Ideas not yet used: hydration myths, fruit-forward desserts, stretch your hands/
 - 2026-12-09 (evening) run: queue covers Dec 10-13 (4 full days, 8 posts each) plus tonight's last two Dec 9 posts; no ERROR statuses, no new days needed. Next run: add Dec 14+ (coverage drops under 4 full days on Dec 10).
 
 - 2026-12-10 run: queue covered Dec 10-13; added Dec 14 and 15 (full mix + TikTok copies, JPG for TikTok photos, offsets -06:00). Queue now runs through 2026-12-15. All 16 posts verified via getScheduledPosts. New topics used: winter hand care, quinoa ideas carousel, wipe your phone screen, start a winter tradition, calmer holiday gift list, ginger ideas carousel, wash your water bottle, start helping out (volunteering).
+
+- 2026-12-10 (evening) run: queue already covers Dec 11-15 (5 full days, 8 posts each) plus tonight's two Dec 10 reels; no ERROR statuses, videoCoverMilliseconds present on TikTok videos; no new days needed. Next run: add Dec 16+ when coverage drops under 4 full days (Dec 12).
