@@ -106,3 +106,5 @@ Ideas not yet used: hydration myths, fruit-forward desserts, stretch your hands/
 - 2026-12-10 (evening) run: queue already covers Dec 11-15 (5 full days, 8 posts each) plus tonight's two Dec 10 reels; no ERROR statuses, videoCoverMilliseconds present on TikTok videos; no new days needed. Next run: add Dec 16+ when coverage drops under 4 full days (Dec 12).
 
 - 2026-12-11 run: queue covers Dec 12-15 (4 full days, 8 posts each) plus all 8 posts for Dec 11; all PENDING, TikTok video covers present, no PNGs on TikTok photo posts; no new days needed. Next run: add Dec 16+ (coverage drops under 4 full days on Dec 12).
+
+- 2026-12-11 (evening) run: queue covers Dec 12-15 (4 full days, 8 posts each) plus tonight's Dec 11 20:16/22:29 posts; all PENDING, no ERROR, TikTok video covers present, no PNGs on TikTok photo posts; no new days needed. Next run: add Dec 16+ (coverage drops under 4 full days on Dec 12).
