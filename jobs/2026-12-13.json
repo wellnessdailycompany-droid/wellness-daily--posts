@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-13",
+ "photos": {
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797131921929a56759b1655b332d491b27841bc4d0419f565c_1797131942163_298e89e2.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797131922882c323afa74840446e61be924aaf3459eeabc599_1797131940120_1504aa67.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217971319238514e5823ec317b6ea9d3f5e181cf6332a5c0f0eb_1797131948027_8016ec1d.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797131924858e14146857e7ceaf6846d2c1b56e6ac777699df_1797131934671_5f173b7c.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217971319259754b0734cede0d35a658963f07bc220d4b2b8d5c_1797131943037_b31ea7d5.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797131925426a4a9e4d164f3c176730993b0b2e8dd9de3a326_1797131940447_90298339.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179713192752977dd13f2098096eba9569e39b59e750c19c371_1797131948084_895e3a8d.png"
+ },
+ "reels": {},
+ "carousels": {
+  "avocado": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Ideas to try",
+    "with",
+    "avocado"
+   ],
+   "label": "Avocado ideas",
+   "items": [
+    [
+     [
+      "Mash on toast"
+     ],
+     [
+      "Add lemon and",
+      "a pinch of pepper."
+     ]
+    ],
+    [
+     [
+      "Slice on salads"
+     ],
+     [
+      "A creamy bite",
+      "with crisp greens."
+     ]
+    ],
+    [
+     [
+      "Add to tacos"
+     ],
+     [
+      "Great with beans",
+      "and salsa."
+     ]
+    ],
+    [
+     [
+      "Blend a sauce"
+     ],
+     [
+      "With herbs, lime",
+      "and a splash of water."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save for",
+    "your next",
+    "shop."
+   ],
+   "cta_sub": [
+    "Your favorite way?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "backup": {
+   "image": "P",
+   "kicker": "Sunday task",
+   "title": [
+    "Back up your",
+    "favorite",
+    "photos."
+   ],
+   "body": [
+    "A few minutes now keeps",
+    "those memories safer."
+   ]
+  }
+ }
+}
