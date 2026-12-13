@@ -110,3 +110,5 @@ Ideas not yet used: hydration myths, fruit-forward desserts, stretch your hands/
 - 2026-12-11 (evening) run: queue covers Dec 12-15 (4 full days, 8 posts each) plus tonight's Dec 11 20:16/22:29 posts; all PENDING, no ERROR, TikTok video covers present, no PNGs on TikTok photo posts; no new days needed. Next run: add Dec 16+ (coverage drops under 4 full days on Dec 12).
 
 - 2026-12-12 run: queue covered through Dec 15; added Dec 16 and 17 (full mix + TikTok copies, JPG for TikTok photos, offsets -06:00). Queue now runs through 2026-12-17. New topics used: tidy your spice drawer, broccoli ideas carousel, swap your kitchen sponge, be a kinder shopper, shovel snow gently, bell pepper ideas carousel, wash reusable shopping bags, record a family story.
+
+- 2026-12-12 (evening) run: queue covers Dec 13-17 (5 full days, 8 posts each) plus tonight's Dec 12 20:07/22:23 posts; no ERROR statuses, TikTok video covers present, no PNGs on TikTok photo posts; no new days needed. Next run: add Dec 18+ when coverage drops under 4 full days (Dec 14).
