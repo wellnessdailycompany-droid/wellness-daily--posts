@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-14",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217972183860224ed9c025fac9e754f9bf2572506a1b8c1f8582_1797218395234_94d515f3.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217972183855926438f8a7da3edc67692fae0fdfd3f961e939ff_1797218396081_c0b5d751.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179721838806185fbb282d67f6232524942e9d2086baddf98b7_1797218405192_143814ce.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218389368798132a7c84228b35f5c1a465b83379e37e27b_1797218405645_21244d70.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218390145f39d09b715cb307c823cd4ff1a5ec1abafe509_1797218402452_ecafe1c9.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218389001b70b2a74477c2b606f823ac231da83298e6441_1797218411115_fb6663a6.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218390171c195b830dbec85207d05ecc18a972ce6c67b53_1797218412096_a4978acd.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218391919aaaf13501739a5ff290af8d9343e27fcb649ae_1797218406294_38ebb8cf.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217972184511460f20bbdfc8ca54d9bbb0533a8546905cbeccce_1797218469817_7561a1a7.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218519845ccac66080e7d033652833b8eefaefa9ccbabb6_1797218537299_643b2377.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218453123c0a335079e7be4c79ef57584e00819ba43489f_1797218468679_d839e9e9.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218453931337dd80e214c02e2e5c4590cd6b9313c48f65a_1797218467715_f60ad3bf.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217972184530898547934892c4038781a87d514f9a9196d041e4_1797218471101_7f578cfb.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217972184550145b3fa2cdc51ddff2be86c78e2baff5d7b63b94_1797218475625_c8dae808.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797218456250ca656762e712cf73397b7e77c0d7d1647ceb33_1797218473478_fcfccd01.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217972184580267afbd658227445da69c5198dc2d1b708d80ce0_1797218476082_ebba35ee.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179721845818872c696b5b1db89cb57035f1e615927f62c4c93_1797218470878_dee25c22.png"
+ },
+ "reels": {
+  "am-handcare": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "Winter hand care in",
+   "title_big": [
+    "3 easy",
+    "steps"
+   ],
+   "tips": [
+    [
+     [
+      "Warm, not hot"
+     ],
+     [
+      "Wash with comfortably",
+      "warm water."
+     ]
+    ],
+    [
+     [
+      "Add lotion"
+     ],
+     [
+      "Keep a bottle right",
+      "by the sink."
+     ]
+    ],
+    [
+     [
+      "Glove up"
+     ],
+     [
+      "Pull them on before",
+      "you head outside."
+     ]
+    ]
+   ],
+   "cta": [
+    "Be kind to",
+    "your hands."
+   ]
+  },
+  "pm-tradition": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "Start a new",
+   "title_big": [
+    "winter",
+    "tradition"
+   ],
+   "tips": [
+    [
+     [
+      "Pick something"
+     ],
+     [
+      "A walk, a soup night",
+      "or a favorite movie."
+     ]
+    ],
+    [
+     [
+      "Invite someone"
+     ],
+     [
+      "Family, a friend or",
+      "a neighbor."
+     ]
+    ],
+    [
+     [
+      "Do it again"
+     ],
+     [
+      "Put it on next year's",
+      "calendar now."
+     ]
+    ]
+   ],
+   "cta": [
+    "Make it",
+    "yours."
+   ]
+  }
+ },
+ "carousels": {
+  "quinoa": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy ways with",
+    "quinoa",
+    "to try"
+   ],
+   "label": "Quinoa idea",
+   "items": [
+    [
+     [
+      "Cook a batch"
+     ],
+     [
+      "Make extra and chill it",
+      "for the next few days."
+     ]
+    ],
+    [
+     [
+      "Breakfast bowl"
+     ],
+     [
+      "Warm it with milk, fruit",
+      "and cinnamon."
+     ]
+    ],
+    [
+     [
+      "Toss in salads"
+     ],
+     [
+      "Add veggies, beans",
+      "and a bright dressing."
+     ]
+    ],
+    [
+     [
+      "Stir into soup"
+     ],
+     [
+      "A spoonful makes soup",
+      "feel heartier."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save for",
+    "meal prep."
+   ],
+   "cta_sub": [
+    "How do you like quinoa?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "phonewipe": {
+   "image": "P",
+   "kicker": "Quick clean",
+   "title": [
+    "Give your",
+    "phone screen",
+    "a gentle wipe."
+   ],
+   "body": [
+    "Use a soft cloth.",
+    "Takes under a minute."
+   ]
+  }
+ }
+}
