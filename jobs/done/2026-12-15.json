@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "outputs": {
+  "am-giftlist": [
+   "videos/2026-12-15/am-giftlist-photo.mp4"
+  ],
+  "pm-volunteer": [
+   "videos/2026-12-15/pm-volunteer-photo.mp4"
+  ],
+  "ginger": [
+   "images/2026-12-15-flow-ginger/slide1.png",
+   "images/2026-12-15-flow-ginger/slide2.png",
+   "images/2026-12-15-flow-ginger/slide3.png",
+   "images/2026-12-15-flow-ginger/slide4.png",
+   "images/2026-12-15-flow-ginger/slide5.png",
+   "images/2026-12-15-flow-ginger/slide6.png",
+   "images/2026-12-15-flow-ginger/slide1-tt.jpg",
+   "images/2026-12-15-flow-ginger/slide2-tt.jpg",
+   "images/2026-12-15-flow-ginger/slide3-tt.jpg",
+   "images/2026-12-15-flow-ginger/slide4-tt.jpg",
+   "images/2026-12-15-flow-ginger/slide5-tt.jpg",
+   "images/2026-12-15-flow-ginger/slide6-tt.jpg"
+  ],
+  "waterbottle": [
+   "images/2026-12-15-flow-waterbottle/post.png",
+   "images/2026-12-15-flow-waterbottle/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 17
+}
