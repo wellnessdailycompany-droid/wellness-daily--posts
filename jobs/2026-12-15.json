@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-15",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797304810513c2670fe791a5f29d61bdea8e0ada6c5dd77077_1797304829884_1435eef2.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797304811645cceb5af4e027c6aad3bf6ae2fce15c1aee679f_1797304829774_62ff31d9.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797304813058a262ecc6d4c5ad12813924c87f6f247fca9db7_1797304826751_3f6be7d5.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179730481367533f1a7c43c44499172059af1828f594322bff6_1797304829609_5c13c598.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217973048151394b0734cede0d35a658963f07bc220d4b84e870_1797304830258_c165bee8.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217973048160312e69d8f77ebb6ff0d882025244d1e9e0ebe7dc_1797304837220_d9f3e24d.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217973048170378eaaf0e0958579087d97c57451756d0063760e_1797304832114_22198665.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797304818045dc50f194675e1cbc6bc0c2210aaea0b0e08b0f_1797304840674_2b1a67aa.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179730492711199b13dab45b2d10982c2cf34f4d4639d4765a0_1797304939299_5077b7e9.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797304928194b70b2a74477c2b606f823ac231da8329fc0e3e_1797304947288_05083c50.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179730492913981fbe8801b4cfc8e3454077f6383f7cfb8551f_1797304946790_4308447f.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797304930559cab51c90d4ba35885c8041829e1e0de949aed1_1797304947520_2ade5281.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797304932585e04d4405dfa8354a322f6f89cfd01771e64997_1797304947797_4e800b91.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217973049341689e89f26b858b9d25ce524a85522bfdafafbd39_1797304951918_9492a649.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179730493512949d9e4e345fff0a9cbe1dfa11f8e7ca0705746_1797304945400_9dc579f8.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217973049356265b7c5d80188542749d9bf0e4ecbfb37fb6ee4d_1797304952686_033b7cf5.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797305016562ca656762e712cf73397b7e77c0d7d164b25cdb_1797305034672_b4018e18.png"
+ },
+ "reels": {
+  "am-giftlist": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "A calmer holiday",
+   "title_big": [
+    "gift list",
+    "in 3 steps"
+   ],
+   "tips": [
+    [
+     [
+      "List the names"
+     ],
+     [
+      "Get everyone out of",
+      "your head and on paper."
+     ]
+    ],
+    [
+     [
+      "Set a limit"
+     ],
+     [
+      "Choose a budget that",
+      "feels comfortable."
+     ]
+    ],
+    [
+     [
+      "Check them off"
+     ],
+     [
+      "One at a time, with",
+      "no last-minute rush."
+     ]
+    ]
+   ],
+   "cta": [
+    "Save for",
+    "shopping."
+   ]
+  },
+  "pm-volunteer": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "3 simple ways to",
+   "title_big": [
+    "start",
+    "helping out"
+   ],
+   "tips": [
+    [
+     [
+      "Pick a cause"
+     ],
+     [
+      "Food, animals, books:",
+      "what do you care about?"
+     ]
+    ],
+    [
+     [
+      "Ask what helps"
+     ],
+     [
+      "Local groups can tell",
+      "you what they need."
+     ]
+    ],
+    [
+     [
+      "Start small"
+     ],
+     [
+      "One shift or one",
+      "drop-off counts."
+     ]
+    ]
+   ],
+   "cta": [
+    "Give what",
+    "you can."
+   ]
+  }
+ },
+ "carousels": {
+  "ginger": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Cozy ways with",
+    "fresh",
+    "ginger"
+   ],
+   "label": "Ginger idea",
+   "items": [
+    [
+     [
+      "Steep a mug"
+     ],
+     [
+      "Add a few slices",
+      "to hot water."
+     ]
+    ],
+    [
+     [
+      "Add to stir-fry"
+     ],
+     [
+      "Grate it in with garlic",
+      "and your veggies."
+     ]
+    ],
+    [
+     [
+      "Whisk a dressing"
+     ],
+     [
+      "Mix with citrus, oil",
+      "and a little honey."
+     ]
+    ],
+    [
+     [
+      "Spice up oats"
+     ],
+     [
+      "A little grated ginger",
+      "adds warm flavor."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for later."
+   ],
+   "cta_sub": [
+    "Love it or leave it?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "waterbottle": {
+   "image": "P",
+   "kicker": "Daily reminder",
+   "title": [
+    "Wash your",
+    "water bottle",
+    "today."
+   ],
+   "body": [
+    "Warm soapy water, lid and all.",
+    "Let it air dry overnight."
+   ]
+  }
+ }
+}
