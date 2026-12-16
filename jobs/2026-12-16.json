@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-16",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179739117606599a3f43520201fc0164769d66e52699f6e0571_1797391192847_b30fd849.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179739117739233f1a7c43c44499172059af1828f594392b476_1797391200219_ce260158.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217973911867409953a9193bc3926b190298875f636f3ee65d22_1797391199631_60e5f1e3.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179739118795735c9db62ef7a9766eeb1c4efe709aaa930fd41_1797391212909_0bf6c989.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217973911891354b0734cede0d35a658963f07bc220d4b6ef64b_1797391205254_26cedce9.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797391189991c195b830dbec85207d05ecc18a972ce6810481_1797391209920_6c29537c.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797391190439e1f2c28e220bf76d8a56e2a46eaa08e9f89ea0_1797391200517_bf8c85de.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797391190966f419ea1e39f9dd10a4a699a297e9c9a1e116be_1797391206146_2a48fc3e.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797391298044cceb5af4e027c6aad3bf6ae2fce15c1ad396b7_1797391309619_4a090259.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797391298202e06db01f38fbb905edbc4e87c2816c5e762b08_1797391317660_4cec032f.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179739129874989d42e27515f10b9851ac8a38a24d9cd56b3a0_1797391308073_decde9ee.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179739130105711300f35b2a874e35aceb4d35afb57b87ce3d1_1797391311960_b086f1e8.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217973913017239f6cd41e8514911883ec9f138006f90fea3e83_1797391318166_443b32e6.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797391303014a0b324f8ecfaf9ce03201b1eca3b66d8b02b4c_1797391315970_50147c34.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179739130404677dd13f2098096eba9569e39b59e750c9c55cd_1797391316011_f9b90faa.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179739130408615b33ccaa151d3ed7feaaa761bc71c37842ca9_1797391315045_deb2c020.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797391396007600f73c29fbe2d8b6aeb9e23538767e7ac2b98_1797391416152_2647158d.png"
+ },
+ "reels": {
+  "am-spices": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "Tidy your spices:",
+   "title_big": [
+    "3 steps"
+   ],
+   "tips": [
+    [
+     [
+      "Pull them out"
+     ],
+     [
+      "Set every jar on",
+      "the counter."
+     ]
+    ],
+    [
+     [
+      "Check labels"
+     ],
+     [
+      "Spot duplicates and",
+      "faded old jars."
+     ]
+    ],
+    [
+     [
+      "Group and store"
+     ],
+     [
+      "Keep your favorites",
+      "up front."
+     ]
+    ]
+   ],
+   "cta": [
+    "Cook with",
+    "ease."
+   ]
+  },
+  "pm-kindshopper": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "3 ways to be a",
+   "title_big": [
+    "kinder",
+    "shopper"
+   ],
+   "tips": [
+    [
+     [
+      "Be patient"
+     ],
+     [
+      "Lines move slowly.",
+      "Take a breath."
+     ]
+    ],
+    [
+     [
+      "Say thank you"
+     ],
+     [
+      "Workers are having",
+      "a busy season too."
+     ]
+    ],
+    [
+     [
+      "Return the cart"
+     ],
+     [
+      "A small favor for",
+      "the next person."
+     ]
+    ]
+   ],
+   "cta": [
+    "Pass it",
+    "on."
+   ]
+  }
+ },
+ "carousels": {
+  "broccoli": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Ideas with",
+    "fresh",
+    "broccoli"
+   ],
+   "label": "Broccoli idea",
+   "items": [
+    [
+     [
+      "Roast it until",
+      "crispy"
+     ],
+     [
+      "Oil, salt and a hot oven."
+     ]
+    ],
+    [
+     [
+      "Steam and",
+      "add lemon"
+     ],
+     [
+      "A bright, easy side."
+     ]
+    ],
+    [
+     [
+      "Toss it into",
+      "stir-fry"
+     ],
+     [
+      "Add it near the end",
+      "to keep some crunch."
+     ]
+    ],
+    [
+     [
+      "Blend into soup"
+     ],
+     [
+      "Stems work well too."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for your",
+    "next shop."
+   ],
+   "cta_sub": [
+    "How do you like it?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "sponge": {
+   "image": "P",
+   "kicker": "Kitchen check",
+   "title": [
+    "Swap out your",
+    "old kitchen",
+    "sponge."
+   ],
+   "body": [
+    "A fresh one is a small,",
+    "easy reset."
+   ]
+  }
+ }
+}
