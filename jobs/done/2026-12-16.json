@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "outputs": {
+  "am-spices": [
+   "videos/2026-12-16/am-spices-photo.mp4"
+  ],
+  "pm-kindshopper": [
+   "videos/2026-12-16/pm-kindshopper-photo.mp4"
+  ],
+  "broccoli": [
+   "images/2026-12-16-flow-broccoli/slide1.png",
+   "images/2026-12-16-flow-broccoli/slide2.png",
+   "images/2026-12-16-flow-broccoli/slide3.png",
+   "images/2026-12-16-flow-broccoli/slide4.png",
+   "images/2026-12-16-flow-broccoli/slide5.png",
+   "images/2026-12-16-flow-broccoli/slide6.png",
+   "images/2026-12-16-flow-broccoli/slide1-tt.jpg",
+   "images/2026-12-16-flow-broccoli/slide2-tt.jpg",
+   "images/2026-12-16-flow-broccoli/slide3-tt.jpg",
+   "images/2026-12-16-flow-broccoli/slide4-tt.jpg",
+   "images/2026-12-16-flow-broccoli/slide5-tt.jpg",
+   "images/2026-12-16-flow-broccoli/slide6-tt.jpg"
+  ],
+  "sponge": [
+   "images/2026-12-16-flow-sponge/post.png",
+   "images/2026-12-16-flow-sponge/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 17
+}
