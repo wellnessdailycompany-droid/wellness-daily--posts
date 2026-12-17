@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-17",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179747763105734cac430b5ac258905380d809540adb431a52c_1797477647384_777a1c64.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217974776330428547934892c4038781a87d514f9a9196223d26_1797477653146_438f8411.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797477635058a56759b1655b332d491b27841bc4d0417c2d0a_1797477646939_62cbb5bc.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217974776350603c1f91f892e9aff2a902d86b047fe2423071ee_1797477652443_cbea0913.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797477635622d4c69f90bdf814940b1abafd46c62ec61567e5_1797477649741_d87841fb.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217974776371288792bd17575462d883d5a21b523815c5721564_1797477653713_9fd6ba9f.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179747763808568bed1fb63597428c3971f167251da48d725b2_1797477646339_581ded42.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797477639017c0a335079e7be4c79ef57584e00819bafcd9d0_1797477661184_8e752db0.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797477692501dbab82a5e050003614ff9828ffe9bef26b8572_1797477709874_e7ddc5b3.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179747769308599b13dab45b2d10982c2cf34f4d4639d3c8b87_1797477710319_7789a3d8.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179747769501511300f35b2a874e35aceb4d35afb57b8f875dd_1797477706827_c5eca874.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797477696024ba082e75ad6045f729531cc716e805ec64127c_1797477710127_d6221f52.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217974776969668fef509893d762bd38fa7b39384b5467acace1_1797477712898_7f0ce37b.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797477698397d45041e92366fce25871fcc31e231b4d465169_1797477708845_0eaef891.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179747769894935c9db62ef7a9766eeb1c4efe709aaa9ec50bd_1797477715297_9ab35a49.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797477700449f5fadfdc607fef478c6f908597481ccece2c2e_1797477713149_12a48de0.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217974777570044498c7002523dcce63b4e4e02dd9ae9cd122f1_1797477772560_2a8efce3.png"
+ },
+ "reels": {
+  "am-shovel": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "Shoveling snow?",
+   "title_big": [
+    "Go",
+    "gently"
+   ],
+   "tips": [
+    [
+     [
+      "Warm up first"
+     ],
+     [
+      "March in place for",
+      "a few minutes."
+     ]
+    ],
+    [
+     [
+      "Lift less"
+     ],
+     [
+      "Push when you can.",
+      "Take small scoops."
+     ]
+    ],
+    [
+     [
+      "Take breaks"
+     ],
+     [
+      "Rest often, and stop",
+      "if you feel unwell."
+     ]
+    ]
+   ],
+   "cta": [
+    "Pace",
+    "yourself."
+   ]
+  },
+  "pm-familystory": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "Save a memory:",
+   "title_big": [
+    "record a",
+    "story"
+   ],
+   "tips": [
+    [
+     [
+      "Pick a person"
+     ],
+     [
+      "A relative or friend",
+      "with tales to tell."
+     ]
+    ],
+    [
+     [
+      "Ask a question"
+     ],
+     [
+      "\"What were winters",
+      "like for you?\""
+     ]
+    ],
+    [
+     [
+      "Press record"
+     ],
+     [
+      "With their OK, then",
+      "save it somewhere safe."
+     ]
+    ]
+   ],
+   "cta": [
+    "Listen.",
+    "Keep it."
+   ]
+  }
+ },
+ "carousels": {
+  "peppers": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Ways to use",
+    "bell",
+    "peppers"
+   ],
+   "label": "Pepper idea",
+   "items": [
+    [
+     [
+      "Slice for",
+      "dipping"
+     ],
+     [
+      "Pair with your",
+      "favorite dip."
+     ]
+    ],
+    [
+     [
+      "Add to",
+      "eggs"
+     ],
+     [
+      "Dice into an omelet",
+      "or a scramble."
+     ]
+    ],
+    [
+     [
+      "Stuff and",
+      "bake"
+     ],
+     [
+      "Fill with rice and beans."
+     ]
+    ],
+    [
+     [
+      "Sheet-pan",
+      "fajitas"
+     ],
+     [
+      "Roast with onions."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for your",
+    "next shop."
+   ],
+   "cta_sub": [
+    "Which color is your pick?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "bags": {
+   "image": "P",
+   "kicker": "Quick chore",
+   "title": [
+    "Wash your",
+    "reusable",
+    "shopping bags."
+   ],
+   "body": [
+    "Check the care label,",
+    "then let them dry fully."
+   ]
+  }
+ }
+}
