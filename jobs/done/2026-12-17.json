@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "outputs": {
+  "am-shovel": [
+   "videos/2026-12-17/am-shovel-photo.mp4"
+  ],
+  "pm-familystory": [
+   "videos/2026-12-17/pm-familystory-photo.mp4"
+  ],
+  "peppers": [
+   "images/2026-12-17-flow-peppers/slide1.png",
+   "images/2026-12-17-flow-peppers/slide2.png",
+   "images/2026-12-17-flow-peppers/slide3.png",
+   "images/2026-12-17-flow-peppers/slide4.png",
+   "images/2026-12-17-flow-peppers/slide5.png",
+   "images/2026-12-17-flow-peppers/slide6.png",
+   "images/2026-12-17-flow-peppers/slide1-tt.jpg",
+   "images/2026-12-17-flow-peppers/slide2-tt.jpg",
+   "images/2026-12-17-flow-peppers/slide3-tt.jpg",
+   "images/2026-12-17-flow-peppers/slide4-tt.jpg",
+   "images/2026-12-17-flow-peppers/slide5-tt.jpg",
+   "images/2026-12-17-flow-peppers/slide6-tt.jpg"
+  ],
+  "bags": [
+   "images/2026-12-17-flow-bags/post.png",
+   "images/2026-12-17-flow-bags/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 17
+}
