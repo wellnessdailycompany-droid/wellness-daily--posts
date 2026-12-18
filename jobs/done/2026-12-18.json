@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "outputs": {
+  "tofu": [
+   "images/2026-12-18-flow-tofu/slide1.png",
+   "images/2026-12-18-flow-tofu/slide2.png",
+   "images/2026-12-18-flow-tofu/slide3.png",
+   "images/2026-12-18-flow-tofu/slide4.png",
+   "images/2026-12-18-flow-tofu/slide5.png",
+   "images/2026-12-18-flow-tofu/slide6.png",
+   "images/2026-12-18-flow-tofu/slide1-tt.jpg",
+   "images/2026-12-18-flow-tofu/slide2-tt.jpg",
+   "images/2026-12-18-flow-tofu/slide3-tt.jpg",
+   "images/2026-12-18-flow-tofu/slide4-tt.jpg",
+   "images/2026-12-18-flow-tofu/slide5-tt.jpg",
+   "images/2026-12-18-flow-tofu/slide6-tt.jpg"
+  ],
+  "glasses": [
+   "images/2026-12-18-flow-glasses/post.png",
+   "images/2026-12-18-flow-glasses/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 7
+}
