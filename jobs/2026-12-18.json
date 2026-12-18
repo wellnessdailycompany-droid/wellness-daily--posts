@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-18",
+ "photos": {
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217975640679719f6cd41e8514911883ec9f138006f90fc606ac_1797564080333_5949b0db.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217975640685652504cb05148e9a08cc7612c3f2b24e5221fb45_1797564080059_a51df6ff.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179756406889772c696b5b1db89cb57035f1e615927f68fc92b_1797564087437_44436cd5.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217975640695129ded32e803badef81244c2c5f5c7f1be384761_1797564084749_05e248ca.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797564070929e14146857e7ceaf6846d2c1b56e6ac779ea21d_1797564089936_5e380edf.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797564071500b0b21285264a6e57d5de0f3c9dff48505186ac_1797564100384_5fcdc7ff.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797564072411f6062c0432612ee8d02c106a4a4450105a9122_1797564089502_28a1616c.png"
+ },
+ "reels": {},
+ "carousels": {
+  "tofu": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy ways with",
+    "a block",
+    "of tofu"
+   ],
+   "label": "Tofu idea",
+   "items": [
+    [
+     [
+      "Crisp it in",
+      "a hot pan"
+     ],
+     [
+      "Press, cube and cook",
+      "until golden."
+     ]
+    ],
+    [
+     [
+      "Scramble it",
+      "for breakfast"
+     ],
+     [
+      "Crumble with veggies",
+      "and a pinch of spice."
+     ]
+    ],
+    [
+     [
+      "Blend it into",
+      "a smoothie"
+     ],
+     [
+      "Soft tofu makes it",
+      "thick and creamy."
+     ]
+    ],
+    [
+     [
+      "Simmer it",
+      "in soup"
+     ],
+     [
+      "Add cubes to a warm",
+      "veggie broth."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for your",
+    "next meal."
+   ],
+   "cta_sub": [
+    "How do you like tofu?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "glasses": {
+   "image": "P",
+   "kicker": "Small daily care",
+   "title": [
+    "Give your",
+    "glasses a",
+    "gentle clean."
+   ],
+   "body": [
+    "A soft cloth and a little",
+    "care go a long way."
+   ]
+  }
+ }
+}
