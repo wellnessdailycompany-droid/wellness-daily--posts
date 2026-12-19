@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-19",
+ "photos": {
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217976504412349f6cd41e8514911883ec9f138006f90f9d5c17_1797650460371_91198f19.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179765044170299b13dab45b2d10982c2cf34f4d4639d31e0d7_1797650455999_b657b747.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797650442713ba082e75ad6045f729531cc716e805eca60299_1797650455108_cc1ff282.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179765044411781fbe8801b4cfc8e3454077f6383f7cfcad3fc_1797650466923_621b39e0.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217976504453479953a9193bc3926b190298875f636f3ef91b7a_1797650464193_a2f6aa2b.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797650446141904c389cfd819598df3df498c1c521897c94ce_1797650468078_6fc28b2b.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179765044683699b13dab45b2d10982c2cf34f4d4639de56fce_1797650456111_15287803.png"
+ },
+ "reels": {},
+ "carousels": {
+  "tomato": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy ways with",
+    "canned",
+    "tomato"
+   ],
+   "label": "Tomato idea",
+   "items": [
+    [
+     [
+      "Make a quick",
+      "pasta sauce"
+     ],
+     [
+      "Simmer with garlic",
+      "and dried basil."
+     ]
+    ],
+    [
+     [
+      "Poach eggs",
+      "right in it"
+     ],
+     [
+      "A cozy one-pan meal",
+      "with toast."
+     ]
+    ],
+    [
+     [
+      "Blend a",
+      "simple soup"
+     ],
+     [
+      "Warm, blend and add",
+      "a swirl of yogurt."
+     ]
+    ],
+    [
+     [
+      "Start a pot",
+      "of chili"
+     ],
+     [
+      "Add beans and spices,",
+      "then let it bubble."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for your",
+    "pantry."
+   ],
+   "cta_sub": [
+    "What do you make first?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "handles": {
+   "image": "P",
+   "kicker": "Quick clean",
+   "title": [
+    "Wipe down",
+    "your door",
+    "handles."
+   ],
+   "body": [
+    "A two-minute job for the",
+    "spots everyone touches."
+   ]
+  }
+ }
+}
