@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "outputs": {
+  "tomato": [
+   "images/2026-12-19-flow-tomato/slide1.png",
+   "images/2026-12-19-flow-tomato/slide2.png",
+   "images/2026-12-19-flow-tomato/slide3.png",
+   "images/2026-12-19-flow-tomato/slide4.png",
+   "images/2026-12-19-flow-tomato/slide5.png",
+   "images/2026-12-19-flow-tomato/slide6.png",
+   "images/2026-12-19-flow-tomato/slide1-tt.jpg",
+   "images/2026-12-19-flow-tomato/slide2-tt.jpg",
+   "images/2026-12-19-flow-tomato/slide3-tt.jpg",
+   "images/2026-12-19-flow-tomato/slide4-tt.jpg",
+   "images/2026-12-19-flow-tomato/slide5-tt.jpg",
+   "images/2026-12-19-flow-tomato/slide6-tt.jpg"
+  ],
+  "handles": [
+   "images/2026-12-19-flow-handles/post.png",
+   "images/2026-12-19-flow-handles/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 7
+}
