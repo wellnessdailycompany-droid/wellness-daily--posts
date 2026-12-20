@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "outputs": {
+  "spinach": [
+   "images/2026-12-20-flow-spinach/slide1.png",
+   "images/2026-12-20-flow-spinach/slide2.png",
+   "images/2026-12-20-flow-spinach/slide3.png",
+   "images/2026-12-20-flow-spinach/slide4.png",
+   "images/2026-12-20-flow-spinach/slide5.png",
+   "images/2026-12-20-flow-spinach/slide6.png",
+   "images/2026-12-20-flow-spinach/slide1-tt.jpg",
+   "images/2026-12-20-flow-spinach/slide2-tt.jpg",
+   "images/2026-12-20-flow-spinach/slide3-tt.jpg",
+   "images/2026-12-20-flow-spinach/slide4-tt.jpg",
+   "images/2026-12-20-flow-spinach/slide5-tt.jpg",
+   "images/2026-12-20-flow-spinach/slide6-tt.jpg"
+  ],
+  "toothbrush": [
+   "images/2026-12-20-flow-toothbrush/post.png",
+   "images/2026-12-20-flow-toothbrush/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 7
+}
