@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-20",
+ "photos": {
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797736835151718115c1869987166c12ff7f50db9b4ed5f981_1797736850527_4f1f9c9c.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217977368371774e5823ec317b6ea9d3f5e181cf6332a54577c5_1797736847373_b62ca6e3.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179773683749116e812ea4822a09eb3d0e01cc9319ecd2166c1_1797736851451_c36d43ff.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797736838188aaaf13501739a5ff290af8d9343e27fc49de2a_1797736857888_a4d85953.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179773683942845c07e4ff35b1f55227084b3d76e9a80b10ea1_1797736853550_c4f410b7.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797736840462e8ad6f8fac80a9b78040141fa10ae51d4dc71b_1797736855780_70c28a5b.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797736841083ef9a07adf34cf0fac1320e81624057e0e14cf9_1797736851958_2226ec3c.png"
+ },
+ "reels": {},
+ "carousels": {
+  "spinach": {
+   "images": ["C1","C2","C3","C4","C5","C6"],
+   "cover": ["Easy ways with","fresh","spinach"],
+   "label": "Spinach idea",
+   "items": [
+    [["Stir it into","eggs"],["A handful wilts fast","in a warm pan."]],
+    [["Blend it into","a smoothie"],["Banana and berries","make it tasty."]],
+    [["Toss it with","hot pasta"],["Add it right before","serving."]],
+    [["Build a","simple salad"],["Add fruit, nuts and","your favorite dressing."]]
+   ],
+   "cta_big": ["Save this","for your","next shop."],
+   "cta_sub": ["How do you like spinach?","Tell us below."]
+  }
+ },
+ "posts": {
+  "toothbrush": {
+   "image": "P",
+   "kicker": "Quick check",
+   "title": ["Time for a","fresh","toothbrush?"],
+   "body": ["Frayed bristles are a sign","it is time to swap."]
+  }
+ }
+}
