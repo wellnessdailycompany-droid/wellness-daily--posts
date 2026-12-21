@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "outputs": {
+  "am-winter": [
+   "videos/2026-12-21/am-winter-photo.mp4"
+  ],
+  "pm-wallet": [
+   "videos/2026-12-21/pm-wallet-photo.mp4"
+  ],
+  "chickpea": [
+   "images/2026-12-21-flow-chickpea/slide1.png",
+   "images/2026-12-21-flow-chickpea/slide2.png",
+   "images/2026-12-21-flow-chickpea/slide3.png",
+   "images/2026-12-21-flow-chickpea/slide4.png",
+   "images/2026-12-21-flow-chickpea/slide5.png",
+   "images/2026-12-21-flow-chickpea/slide6.png",
+   "images/2026-12-21-flow-chickpea/slide1-tt.jpg",
+   "images/2026-12-21-flow-chickpea/slide2-tt.jpg",
+   "images/2026-12-21-flow-chickpea/slide3-tt.jpg",
+   "images/2026-12-21-flow-chickpea/slide4-tt.jpg",
+   "images/2026-12-21-flow-chickpea/slide5-tt.jpg",
+   "images/2026-12-21-flow-chickpea/slide6-tt.jpg"
+  ],
+  "cords": [
+   "images/2026-12-21-flow-cords/post.png",
+   "images/2026-12-21-flow-cords/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 17
+}
