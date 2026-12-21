@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-21",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823217748b70b2a74477c2b606f823ac231da8329318171_1797823236967_ad9f3cc4.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823219200e40cd0a5f20110aac1f60c7d99b546347eccb4_1797823236408_56329d2f.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823220197c0a335079e7be4c79ef57584e00819baf04b8e_1797823233989_4e84a4d0.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823222744641a02d40a43d449f07de84c480b390d894f5f_1797823235299_5acfe4d5.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217978232230502e03d1d5cb4d12864ab68947fc6ea2077b114b_1797823246939_855ba2dd.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179782322453972c696b5b1db89cb57035f1e615927f6f63586_1797823236185_d74a6b24.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823224799ba082e75ad6045f729531cc716e805ecb09734_1797823247729_45fffd06.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179782322604749d9e4e345fff0a9cbe1dfa11f8e7ca0f08a8d_1797823247375_f1926759.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823330241f5fadfdc607fef478c6f908597481cce1182e8_1797823345379_e9a01c4b.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179782333119250b1c418616fd9b5f78a16c5c9d341624748bd_1797823344913_e3977e95.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823332254e0570d30189b68d5608c0b11774ff85b75d79b_1797823349236_262316b8.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217978233334448823a6d9d4020aa2a4c8e545461b44d5a976f0_1797823348678_46cf58fe.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217978233344660c64a0471125ddcff16fb53685966178a07acf_1797823347498_529ce2e2.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823335528c0a335079e7be4c79ef57584e00819ba8f1dd2_1797823351279_69892728.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823336409312d4ce6e0ff480f3ded581ca0cd03ed1c9230_1797823354951_d4c25791.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823337542abaf251a9e3e40d15c8e00729ca74a8eff7a13_1797823350699_3df9aa78.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797823476505e3e9275467fdb9818f9fefcdf3ebba71c0ff57_1797823487173_90122d90.png"
+ },
+ "reels": {
+  "am-winter": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "Hello, winter:",
+   "title_big": [
+    "3 cozy",
+    "ideas"
+   ],
+   "tips": [
+    [
+     [
+      "Cook it warm"
+     ],
+     [
+      "Try a soup or stew",
+      "for dinner tonight."
+     ]
+    ],
+    [
+     [
+      "Bundle up"
+     ],
+     [
+      "Layer up for a short",
+      "stroll outside."
+     ]
+    ],
+    [
+     [
+      "Pick a book"
+     ],
+     [
+      "Choose a story for",
+      "the long evenings."
+     ]
+    ]
+   ],
+   "cta": [
+    "Which one",
+    "is yours?"
+   ]
+  },
+  "pm-wallet": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "Clean out your",
+   "title_big": [
+    "wallet in",
+    "3 steps"
+   ],
+   "tips": [
+    [
+     [
+      "Empty it out"
+     ],
+     [
+      "Lay everything on",
+      "a table."
+     ]
+    ],
+    [
+     [
+      "Toss receipts"
+     ],
+     [
+      "Keep only the ones",
+      "you still need."
+     ]
+    ],
+    [
+     [
+      "Keep basics"
+     ],
+     [
+      "Put back what you",
+      "use often."
+     ]
+    ]
+   ],
+   "cta": [
+    "Lighter",
+    "wallet."
+   ]
+  }
+ },
+ "carousels": {
+  "chickpea": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy ways with",
+    "canned",
+    "chickpeas"
+   ],
+   "label": "Chickpea idea",
+   "items": [
+    [
+     [
+      "Roast them",
+      "until crisp"
+     ],
+     [
+      "Toss with oil and spices,",
+      "then bake."
+     ]
+    ],
+    [
+     [
+      "Add them to",
+      "a salad"
+     ],
+     [
+      "Rinse, drain and toss",
+      "them right in."
+     ]
+    ],
+    [
+     [
+      "Simmer into",
+      "a stew"
+     ],
+     [
+      "Tomatoes and warm spices",
+      "go well."
+     ]
+    ],
+    [
+     [
+      "Mash for a",
+      "sandwich"
+     ],
+     [
+      "Mix with yogurt, lemon",
+      "and herbs."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for your",
+    "pantry."
+   ],
+   "cta_sub": [
+    "What would you make?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "cords": {
+   "image": "P",
+   "kicker": "Small tidy-up",
+   "title": [
+    "Untangle",
+    "one drawer",
+    "of cords."
+   ],
+   "body": [
+    "Keep what you use and",
+    "label the chargers."
+   ]
+  }
+ }
+}
