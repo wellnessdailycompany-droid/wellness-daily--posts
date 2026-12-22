@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-22",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797909672161f9cb936a41ab283113693068986f31c3ad1431_1797909690784_6c898100.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797909675663e8a97f786c365ea5f8ca348976dbfcd2825191_1797909692006_963c7743.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797909677445c41b39946b92a3163d51611244fc4a0d5ec4cc_1797909692907_7abbb348.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797909677577d82d61e1341a38f1d55b18f5893f198b439fc5_1797909693452_c4ea889a.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217979096780282f80eccefd17d3ad8bf388413c8ac01a8c758b_1797909695557_49155aed.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797909678860085ce2a5b85bafc715e5d42a46d0455113c7bd_1797909698637_c90a85cb.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797909680112085ce2a5b85bafc715e5d42a46d04551f5db0f_1797909697116_afebea60.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179790967984949d9e4e345fff0a9cbe1dfa11f8e7ca0488ed8_1797909697843_01283287.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217979097505325d6d8f07cf2a752c74db4b42ef6a643ea3f40a_1797909768356_d7a3a3f2.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797909751166312d4ce6e0ff480f3ded581ca0cd03ed1c7d80_1797909771678_9521d5f3.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217979097516660f20bbdfc8ca54d9bbb0533a8546905c30e6f5_1797909768966_ca51455a.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217979097534809aa9d0b0344e85196ac345634277259c80f167_1797909769372_4bc67669.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217979097551269601394fd5171fb187b1a439528361d3487ef3_1797909771112_30bbd222.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217979097554772e03d1d5cb4d12864ab68947fc6ea20748b146_1797909770467_9b1221d0.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217979097561706ac55f1ae722766e84a3a1d53b37ba2dabe3b7_1797909770507_aea84534.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021797909757120ec39001cad8ae999c8f17eed1b37944edf0fd6_1797909777302_2dd287e7.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179790981227945c07e4ff35b1f55227084b3d76e9a8056891b_1797909832418_379f3b4b.png"
+ },
+ "reels": {
+  "am-fridge": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "Fridge shelf reset:",
+   "title_big": [
+    "3 steps"
+   ],
+   "tips": [
+    [
+     [
+      "Clear it out"
+     ],
+     [
+      "Take everything off",
+      "one shelf."
+     ]
+    ],
+    [
+     [
+      "Wipe it down"
+     ],
+     [
+      "Use a damp cloth and",
+      "mild soap."
+     ]
+    ],
+    [
+     [
+      "Check the dates"
+     ],
+     [
+      "Toss what has expired,",
+      "keep what you use."
+     ]
+    ]
+   ],
+   "cta": [
+    "One shelf.",
+    "Big reset."
+   ]
+  },
+  "pm-guests": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "Hosting soon?",
+   "title_big": [
+    "3 quick",
+    "prep steps"
+   ],
+   "tips": [
+    [
+     [
+      "Tidy the entry"
+     ],
+     [
+      "Clear a spot for coats",
+      "and shoes."
+     ]
+    ],
+    [
+     [
+      "Set out towels"
+     ],
+     [
+      "A fresh one in the",
+      "bathroom is thoughtful."
+     ]
+    ],
+    [
+     [
+      "Plan the snacks"
+     ],
+     [
+      "Pick something simple",
+      "and set it out."
+     ]
+    ]
+   ],
+   "cta": [
+    "Welcome",
+    "them in."
+   ]
+  }
+ },
+ "carousels": {
+  "zucchini": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy ways with",
+    "zucchini",
+    "ideas"
+   ],
+   "label": "Zucchini ideas",
+   "items": [
+    [
+     [
+      "Spiralize it",
+      "into noodles"
+     ],
+     [
+      "Toss with a simple sauce."
+     ]
+    ],
+    [
+     [
+      "Slice and roast",
+      "until golden"
+     ],
+     [
+      "Great as a side dish."
+     ]
+    ],
+    [
+     [
+      "Grate it into",
+      "pancakes"
+     ],
+     [
+      "Mix with egg and flour."
+     ]
+    ],
+    [
+     [
+      "Stir it into",
+      "soups and stews"
+     ],
+     [
+      "It softens as it simmers."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for dinner."
+   ],
+   "cta_sub": [
+    "Which idea first?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "charge": {
+   "image": "P",
+   "kicker": "Evening habit",
+   "title": [
+    "Charge your",
+    "devices",
+    "tonight."
+   ],
+   "body": [
+    "Start tomorrow ready",
+    "to go."
+   ]
+  }
+ }
+}
