@@ -149,3 +149,5 @@ Ideas not yet used: hydration myths, fruit-forward desserts, stretch your hands/
 - 2026-12-21 (evening) run: queue covers Dec 22-25 (4 full days, 8 posts each) plus tonight's Dec 21 20:04/22:23 posts; earlier Dec 21 posts PUBLISHED, no ERROR, TikTok video covers present, no PNGs on TikTok photo posts. No new days needed. Next run: add Dec 26+ (coverage drops under 4 full days on Dec 23).
 
 - 2026-12-22 (morning) run: queue covers Dec 22-25 (4 full days, 8 posts each, 32 total, all PENDING); TikTok video covers present, no PNGs on TikTok photo posts, no ERROR. No new days needed. Next run: add Dec 26+ (coverage drops under 4 full days on Dec 23).
+
+- 2026-12-22 (evening) run: queue covered Dec 23-25 (3 full days); added Dec 26 and 27 (full mix + TikTok copies, JPG for TikTok photos, offsets -06:00). Queue now runs through 2026-12-27. All 16 posts verified via getScheduledPosts. New topics used: after-holidays recharge, leek ideas carousel, water your plants, fresh start prep, simple stir-fry, barley ideas carousel, tidy one bookshelf, pick a word for the new year. Next run: add Dec 28+ when coverage drops under 4 full days (Dec 24).
