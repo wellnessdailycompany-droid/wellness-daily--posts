@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-24",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217980824282369601394fd5171fb187b1a439528361d31797d7_1798082445792_1fb4b461.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179808242974328c256f90ee836450e608b7d1b1192f3dad2fd_1798082448240_32fd2719.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179808243009785fbb282d67f6232524942e9d2086badbd6ca0_1798082446875_5eb64aa4.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798082431157798132a7c84228b35f5c1a465b83379ea465d6_1798082453246_74eb496d.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798082431676b52b40748efca76dec1583940832f7e42b626c_1798082446358_ac35c43b.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217980824330689cf4adffd4482a40b9bfd1b5a653f2345d55bf_1798082458420_b801e93a.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217980824341702504cb05148e9a08cc7612c3f2b24e5265dbbc_1798082453461_068c09bc.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179808243554034cac430b5ac258905380d809540adb463165a_1798082445283_fac52869.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798082507540b825dd5258dc4c388f66926d17e5fb9cfae59f_1798082530006_f748ae45.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179808250958635338acc098a5d522f02313a829aa570a838f2_1798082527775_ceed5e6c.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217980825090615c43ce2d9f034e7655d8947a03ca6d93ef5b4d_1798082524943_7c3aa769.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179808251045528c256f90ee836450e608b7d1b1192f38dd448_1798082528819_50384020.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217980825117637701a42f23cc3d37ac47a8e8735f343a1ce9cd_1798082523474_de038cf4.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217980825129667dca00f85baedac28bed28ae8d5f3a99780036_1798082527944_371b333b.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179808251356799f4740eadd3360aa6250e68d85f7ec728238a_1798082525165_d5049102.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217980825144432b8720b6d986e81ce95e9b006de0a2cb23f679_1798082533097_0fa183ea.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179808257805236582de0ab192f8b1710090b8a2fff5cbb8908_1798082593583_bc6fdf9d.png"
+ },
+ "reels": {
+  "am-morning": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "A gentle morning:",
+   "title_big": [
+    "3 small",
+    "ideas"
+   ],
+   "tips": [
+    [
+     [
+      "Something warm"
+     ],
+     [
+      "Sip tea or cocoa",
+      "before the bustle."
+     ]
+    ],
+    [
+     [
+      "Step outside"
+     ],
+     [
+      "Fresh air for a few",
+      "quiet minutes."
+     ]
+    ],
+    [
+     [
+      "Quick stretch"
+     ],
+     [
+      "Reach up and loosen",
+      "your shoulders."
+     ]
+    ]
+   ],
+   "cta": [
+    "Start",
+    "slowly."
+   ]
+  },
+  "pm-listener": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "Be a good listener:",
+   "title_big": [
+    "3 tips"
+   ],
+   "tips": [
+    [
+     [
+      "Phone away"
+     ],
+     [
+      "Give them your",
+      "full attention."
+     ]
+    ],
+    [
+     [
+      "Ask a follow-up"
+     ],
+     [
+      "Show you are curious",
+      "about their story."
+     ]
+    ],
+    [
+     [
+      "Pause first"
+     ],
+     [
+      "Let them finish",
+      "before you reply."
+     ]
+    ]
+   ],
+   "cta": [
+    "Listen",
+    "well."
+   ]
+  }
+ },
+ "carousels": {
+  "radish": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy radish",
+    "ideas",
+    "to save"
+   ],
+   "label": "Radish idea",
+   "items": [
+    [
+     [
+      "Slice into",
+      "a crisp salad"
+     ],
+     [
+      "Thin rounds add color",
+      "and crunch."
+     ]
+    ],
+    [
+     [
+      "Roast them",
+      "until tender"
+     ],
+     [
+      "Roasting mellows the bite."
+     ]
+    ],
+    [
+     [
+      "Spread on toast",
+      "with butter"
+     ],
+     [
+      "A classic simple snack."
+     ]
+    ],
+    [
+     [
+      "Pickle a",
+      "quick jar"
+     ],
+     [
+      "Slice thin, add vinegar",
+      "and chill."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for your",
+    "next shop."
+   ],
+   "cta_sub": [
+    "Which idea first?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "leftovers": {
+   "image": "P",
+   "kicker": "Kitchen tip",
+   "title": [
+    "Label your",
+    "leftovers",
+    "with the date."
+   ],
+   "body": [
+    "A quick label helps you",
+    "use them in time."
+   ]
+  }
+ }
+}
