@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "outputs": {
+  "am-morning": [
+   "videos/2026-12-24/am-morning-photo.mp4"
+  ],
+  "pm-listener": [
+   "videos/2026-12-24/pm-listener-photo.mp4"
+  ],
+  "radish": [
+   "images/2026-12-24-flow-radish/slide1.png",
+   "images/2026-12-24-flow-radish/slide2.png",
+   "images/2026-12-24-flow-radish/slide3.png",
+   "images/2026-12-24-flow-radish/slide4.png",
+   "images/2026-12-24-flow-radish/slide5.png",
+   "images/2026-12-24-flow-radish/slide6.png",
+   "images/2026-12-24-flow-radish/slide1-tt.jpg",
+   "images/2026-12-24-flow-radish/slide2-tt.jpg",
+   "images/2026-12-24-flow-radish/slide3-tt.jpg",
+   "images/2026-12-24-flow-radish/slide4-tt.jpg",
+   "images/2026-12-24-flow-radish/slide5-tt.jpg",
+   "images/2026-12-24-flow-radish/slide6-tt.jpg"
+  ],
+  "leftovers": [
+   "images/2026-12-24-flow-leftovers/post.png",
+   "images/2026-12-24-flow-leftovers/post-tt.jpg"
+  ]
+ },
+ "errors": [],
+ "model": "gemini-3.1-flash-image",
+ "photos_generated": 17
+}
