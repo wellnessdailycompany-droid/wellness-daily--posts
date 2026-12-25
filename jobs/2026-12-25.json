@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-25",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217981688631189cf4adffd4482a40b9bfd1b5a653f23472b17c_1798168883480_f9d8d590.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798168864150a139bd89baa39633285680c9471d15efc7cfdd_1798168877017_04c3e2f4.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179816887046772c696b5b1db89cb57035f1e615927f69b9d4e_1798168885443_1640a656.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179816887224579d39dabdd16daed9e301f9238148b0799a4a4_1798168892251_0313a192.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798168873079c305af2c12e62e554ff5b6f08b2a8ff746638f_1798168887238_3b563b84.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179816887409049d9e4e345fff0a9cbe1dfa11f8e7ca08530ac_1798168895798_14256165.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179816887513496d528c8df2143421f3e331d7739c2b1806d15_1798168895099_2cd3cf84.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217981688764155b7c5d80188542749d9bf0e4ecbfb37fe74d92_1798168892180_899d446d.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798168984231b1e926b94f741badb049b6681cf829b81b9346_1798169001577_d4bb7283.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217981689851482b8720b6d986e81ce95e9b006de0a2cb48c248_1798169002299_e01c9397.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798168986202c4d1375e87394ab549407fb4b34ce52e7f8622_1798169001449_80185479.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/02179816898746733f1a7c43c44499172059af1828f5943602ec1_1798168999719_37cdf37c.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798168988578c95e3350f28d4e5f7ad155450ef541a32d6151_1798168999996_f0d94fe5.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217981689893963a96cb89bb0639877068f7507e34a86a9e6b67_1798169004852_f6d2f0df.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217981689907768792bd17575462d883d5a21b523815c571b0eb_1798169008467_45ace8ce.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/0217981689931010d9bd7330cfa68208494cd13d7460bbac127a5_1798169009341_c9f6ed1e.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/1LpKxT3JLG0oJKq0dGlH/021798169047469d4c69f90bdf814940b1abafd46c62ec6c8beae_1798169067538_f71998c4.png"
+ },
+ "reels": {
+  "am-enjoyday": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "Enjoy the day:",
+   "title_big": [
+    "3 gentle",
+    "ideas"
+   ],
+   "tips": [
+    [
+     [
+      "Eat slowly"
+     ],
+     [
+      "Savor each bite",
+      "and the company."
+     ]
+    ],
+    [
+     [
+      "Share a laugh"
+     ],
+     [
+      "Swap a favorite",
+      "funny story."
+     ]
+    ],
+    [
+     [
+      "Take a break"
+     ],
+     [
+      "Find a quiet spot",
+      "for a few minutes."
+     ]
+    ]
+   ],
+   "cta": [
+    "Enjoy",
+    "the day."
+   ]
+  },
+  "pm-yearreview": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "Year in review:",
+   "title_big": [
+    "3 prompts"
+   ],
+   "tips": [
+    [
+     [
+      "Best moment"
+     ],
+     [
+      "What made you smile",
+      "most this year?"
+     ]
+    ],
+    [
+     [
+      "One lesson"
+     ],
+     [
+      "What did you learn",
+      "along the way?"
+     ]
+    ],
+    [
+     [
+      "Say thanks"
+     ],
+     [
+      "Who helped you",
+      "this year?"
+     ]
+    ]
+   ],
+   "cta": [
+    "Reflect",
+    "gently."
+   ]
+  }
+ },
+ "carousels": {
+  "peas": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy pea",
+    "ideas",
+    "to save"
+   ],
+   "label": "Pea idea",
+   "items": [
+    [
+     [
+      "Stir into",
+      "fried rice"
+     ],
+     [
+      "Frozen peas work great."
+     ]
+    ],
+    [
+     [
+      "Mash into",
+      "a spread"
+     ],
+     [
+      "Blend with lemon",
+      "and herbs."
+     ]
+    ],
+    [
+     [
+      "Add to soup",
+      "or pasta"
+     ],
+     [
+      "They cook in minutes."
+     ]
+    ],
+    [
+     [
+      "Toss in a",
+      "simple salad"
+     ],
+     [
+      "Sweet peas add a",
+      "fresh pop."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for dinner."
+   ],
+   "cta_sub": [
+    "Which idea first?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "holidays": {
+   "image": "P",
+   "kicker": "Happy holidays",
+   "title": [
+    "Pause and",
+    "enjoy one",
+    "small thing."
+   ],
+   "body": [
+    "Wishing you a calm,",
+    "kind holiday."
+   ]
+  }
+ }
+}
