@@ -1,0 +1,196 @@
+{
+ "date": "2027-01-01",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/0217987736453456438f8a7da3edc67692fae0fdfd3f961b6364d_1798773655914_02b9609f.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179877364573107b4b942199433a510c68da6d01b36ec99e5bf_1798773666693_f17c7387.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773646162ef9a07adf34cf0fac1320e81624057e07de8e4_1798773665337_4095f15e.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/0217987736471997afbd658227445da69c5198dc2d1b7085945dc_1798773667739_24878424.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773648272fdccfc102ca12157f94275e78054dc3b57f308_1798773665948_2ae8a244.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773648627ccac66080e7d033652833b8eefaefa9c3b15fe_1798773661406_46f3abbe.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179877364930196d528c8df2143421f3e331d7739c2b1a34481_1798773665291_2d1f2421.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773649658f39d09b715cb307c823cd4ff1a5ec1abdf16c6_1798773665832_892458af.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773718413378c141953f92ec627da9d675fe03be0f2eee2_1798773734960_63c45ed3.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179877371918234865fa4f4ec67e4268045741fa8093f6dce64_1798773731795_0a0c0136.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/0217987737201045b3fa2cdc51ddff2be86c78e2baff5d7a698ac_1798773734069_b4253d44.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773721189e06db01f38fbb905edbc4e87c2816c5e82ad22_1798773739101_05ac6e61.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773722169904c389cfd819598df3df498c1c5218984c1a0_1798773740077_79ace31d.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773722723373615d827d98655cdf28f8c9eebc817d35f8f_1798773741466_b009e086.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179877372370996d528c8df2143421f3e331d7739c2b1210ec5_1798773742017_8ea0db75.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798773724391682bfa727eaa8ae907bb4f408e14b63db91688_1798773747441_3bcf47c0.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179877378030416e812ea4822a09eb3d0e01cc9319ecdf4b02b_1798773800455_f98919eb.png"
+ },
+ "reels": {
+  "am-walk": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "Start the year with",
+   "title_big": [
+    "a walk"
+   ],
+   "tips": [
+    [
+     [
+      "Pick a time"
+     ],
+     [
+      "Choose a calm window",
+      "like mid-morning."
+     ]
+    ],
+    [
+     [
+      "Invite someone"
+     ],
+     [
+      "A friend or family",
+      "member makes it fun."
+     ]
+    ],
+    [
+     [
+      "Warm drink"
+     ],
+     [
+      "Pack a thermos for",
+      "the way back."
+     ]
+    ]
+   ],
+   "cta": [
+    "See you",
+    "outside."
+   ]
+  },
+  "pm-chili": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "Big-batch chili in",
+   "title_big": [
+    "3 steps"
+   ],
+   "tips": [
+    [
+     [
+      "Soften onions"
+     ],
+     [
+      "Cook onions and peppers",
+      "in a big pot."
+     ]
+    ],
+    [
+     [
+      "Add beans"
+     ],
+     [
+      "Stir in beans, tomatoes",
+      "and your spices."
+     ]
+    ],
+    [
+     [
+      "Simmer low"
+     ],
+     [
+      "Let it bubble gently",
+      "for 30 minutes."
+     ]
+    ]
+   ],
+   "cta": [
+    "Cook once.",
+    "Eat all week."
+   ]
+  }
+ },
+ "carousels": {
+  "turnip": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy turnip",
+    "ideas",
+    "to save"
+   ],
+   "label": "Turnip idea",
+   "items": [
+    [
+     [
+      "Roast with",
+      "herbs"
+     ],
+     [
+      "Cubes with olive oil",
+      "and thyme."
+     ]
+    ],
+    [
+     [
+      "Mash with",
+      "potato"
+     ],
+     [
+      "A lighter, creamy side."
+     ]
+    ],
+    [
+     [
+      "Slice into",
+      "soup"
+     ],
+     [
+      "Adds a mild, sweet bite."
+     ]
+    ],
+    [
+     [
+      "Shred raw",
+      "in slaw"
+     ],
+     [
+      "Crisp and peppery."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for dinner."
+   ],
+   "cta_sub": [
+    "Which idea first?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "calendar": {
+   "image": "P",
+   "kicker": "New year prep",
+   "title": [
+    "Hang a new",
+    "calendar and",
+    "pick one date."
+   ],
+   "body": [
+    "Mark something to look",
+    "forward to this month."
+   ]
+  }
+ }
+}
