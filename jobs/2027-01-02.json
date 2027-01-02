@@ -1,0 +1,197 @@
+{
+ "date": "2027-01-02",
+ "photos": {
+  "A1": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/0217988600665112f80eccefd17d3ad8bf388413c8ac01a10dcb7_1798860083668_8e086771.png",
+  "A2": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860066744f5fadfdc607fef478c6f908597481cceff6c62_1798860081717_25d418a4.png",
+  "A3": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/0217988600683593a96cb89bb0639877068f7507e34a86a8c4c15_1798860086035_70000aac.png",
+  "A4": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860068872c1826595e581f7a440f247fe98485b577116ab_1798860085300_b0fa5622.png",
+  "A5": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860070197b70b2a74477c2b606f823ac231da832986ada0_1798860093449_7aae729e.png",
+  "B1": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/0217988600714156408ead186a36b7a71ea661df61e4b0ca7a1a6_1798860088032_906ad21a.png",
+  "B2": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860072410337dd80e214c02e2e5c4590cd6b9313c5dacad_1798860083078_31f9bcb8.png",
+  "B3": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179886007276361de39c93fac111732577779cd317989516c8f_1798860092079_baa0478b.png",
+  "B4": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860131828d5288a603f9a5ec332174783e04745d270c553_1798860149670_514e13ae.png",
+  "B5": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860133944c891133c7aa592195d19c3080f8a135d3ba623_1798860152439_32d9e751.png",
+  "C1": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179886013433316e812ea4822a09eb3d0e01cc9319ecd950abc_1798860147791_1dc08f63.png",
+  "C2": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860134785085ce2a5b85bafc715e5d42a46d04551c6b4bf_1798860153656_0b9e256a.png",
+  "C3": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179886013637095691c8304a8e23a54dc26928986fec322e50b_1798860150815_a1d3752f.png",
+  "C4": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/02179886013756345c07e4ff35b1f55227084b3d76e9a80f2b407_1798860151768_30a8332d.png",
+  "C5": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860138497eed3fa2be8288e45c6ad198b6ab1561af5f43f_1798860148094_640c2cc6.png",
+  "C6": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860139490373615d827d98655cdf28f8c9eebc817300ba0_1798860161317_849a3dd1.png",
+  "P": "https://cdn.openart.ai/openart-ai/production/2027-01/create-image/1LpKxT3JLG0oJKq0dGlH/021798860193206fd2e0ebdb3eb064cbe39fbfe58bf726365bf65_1798860210522_8d0b3027.png"
+ },
+ "reels": {
+  "am-nocook": {
+   "images": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "title_small": "3 no-cook",
+   "title_big": [
+    "lunch",
+    "ideas"
+   ],
+   "tips": [
+    [
+     [
+      "Grain bowl"
+     ],
+     [
+      "Leftover rice, veggies",
+      "and a drizzle of dressing."
+     ]
+    ],
+    [
+     [
+      "Hummus wrap"
+     ],
+     [
+      "Hummus, greens and",
+      "sliced cucumber."
+     ]
+    ],
+    [
+     [
+      "Snack plate"
+     ],
+     [
+      "Cheese, fruit, nuts",
+      "and whole-grain crackers."
+     ]
+    ]
+   ],
+   "cta": [
+    "Save for",
+    "tomorrow."
+   ]
+  },
+  "pm-daytrip": {
+   "images": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "title_small": "Pack a day-trip",
+   "title_big": [
+    "bag"
+   ],
+   "tips": [
+    [
+     [
+      "Water bottle"
+     ],
+     [
+      "Fill it before",
+      "you leave."
+     ]
+    ],
+    [
+     [
+      "Easy snacks"
+     ],
+     [
+      "Fruit, nuts or",
+      "a small sandwich."
+     ]
+    ],
+    [
+     [
+      "Comfy layers"
+     ],
+     [
+      "A light jacket helps",
+      "when plans change."
+     ]
+    ]
+   ],
+   "cta": [
+    "Pack smart.",
+    "Enjoy the day."
+   ]
+  }
+ },
+ "carousels": {
+  "celery": {
+   "images": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "cover": [
+    "Easy celery",
+    "ideas",
+    "to save"
+   ],
+   "label": "Celery idea",
+   "items": [
+    [
+     [
+      "Snack with",
+      "dips"
+     ],
+     [
+      "Pair with hummus",
+      "or nut butter."
+     ]
+    ],
+    [
+     [
+      "Chop into",
+      "salads"
+     ],
+     [
+      "Adds a fresh crunch."
+     ]
+    ],
+    [
+     [
+      "Simmer in",
+      "soup"
+     ],
+     [
+      "A classic flavor base."
+     ]
+    ],
+    [
+     [
+      "Stir-fry",
+      "quickly"
+     ],
+     [
+      "Slice thin, cook fast."
+     ]
+    ]
+   ],
+   "cta_big": [
+    "Save this",
+    "for lunch."
+   ],
+   "cta_sub": [
+    "Which idea first?",
+    "Tell us below."
+   ]
+  }
+ },
+ "posts": {
+  "coffee": {
+   "image": "P",
+   "kicker": "Kitchen tip",
+   "title": [
+    "Clean your",
+    "coffee maker",
+    "this week."
+   ],
+   "body": [
+    "A quick rinse and wash",
+    "keeps every cup fresh."
+   ]
+  }
+ }
+}
